@@ -1,5 +1,5 @@
-const CACHE_NAME = "spaceco-v1";
-const FILES = ["./", "./index.html", "./manifest.json", "./icon-192.svg", "./icon-512.svg"];
+const CACHE_NAME = "spaceco-v2";
+const FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES)));
   self.skipWaiting();
